@@ -1,0 +1,62 @@
+[
+    {
+        "title": "CVE-1999-0095",
+        "date": "1988-10-01T04:00:00.000",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-0095",
+        "description": "The debug command in Sendmail is enabled, allowing attackers to execute commands as root."
+    },
+    {
+        "title": "CVE-1999-0082",
+        "date": "1988-11-11T05:00:00.000",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-0082",
+        "description": "CWD ~root command in ftpd allows root access."
+    },
+    {
+        "title": "CVE-1999-1471",
+        "date": "1989-01-01T05:00:00.000",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1471",
+        "description": "Buffer overflow in passwd in BSD based operating systems 4.3 and earlier allows local users to gain root privileges by specifying a long shell or GECOS field."
+    },
+    {
+        "title": "CVE-1999-1122",
+        "date": "1989-07-26T04:00:00.000",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1122",
+        "description": "Vulnerability in restore in SunOS 4.0.3 and earlier allows local users to gain privileges."
+    },
+    {
+        "title": "CVE-1999-1467",
+        "date": "1989-10-26T04:00:00.000",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1467",
+        "description": "Vulnerability in rcp on SunOS 4.0.x allows remote attackers from trusted hosts to execute arbitrary commands as root, possibly related to the configuration of the nobody user."
+    },
+    {
+        "title": "CVE-1999-1506",
+        "date": "1990-01-29T05:00:00.000",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1506",
+        "description": "Vulnerability in SMI Sendmail 4.0 and earlier, on SunOS up to 4.0.3, allows remote attackers to access user bin."
+    },
+    {
+        "title": "CVE-1999-0084",
+        "date": "1990-05-01T04:00:00.000",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-0084",
+        "description": "Certain NFS servers allow users to use mknod to gain privileges by creating a writable kmem device and setting the UID to 0."
+    },
+    {
+        "title": "CVE-2000-0388",
+        "date": "1990-05-09T04:00:00.000",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2000-0388",
+        "description": "Buffer overflow in FreeBSD libmytinfo library allows local users to execute commands via a long TERMCAP environmental variable."
+    },
+    {
+        "title": "CVE-1999-0209",
+        "date": "1990-08-14T04:00:00.000",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-0209",
+        "description": "The SunView (SunTools) selection_svc facility allows remote users to read files."
+    },
+    {
+        "title": "CVE-1999-1198",
+        "date": "1990-10-03T04:00:00.000",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1198",
+        "description": "BuildDisk program on NeXT systems before 2.0 does not prompt users for the root password, which allows local users to gain root privileges."
+    }
+]

@@ -1,0 +1,43 @@
+2026-03-08 20:58:13,290 - INFO - Memulai: Socket Scan
+2026-03-08 21:03:17,622 - INFO - Memulai: Socket Scan
+2026-03-08 21:03:17,767 - ERROR - Gagal menjalankan Socket Scan: Command '['python', 'src/scanner.py', '--host', '127.0.0.1', '--ports', '1-200,135,445,653,3306']' returned non-zero exit status 1.
+2026-03-08 21:03:17,767 - INFO - Memulai: Crypto Report
+2026-03-08 21:03:17,847 - ERROR - Gagal menjalankan Crypto Report: Command '['python', 'src/crypto_tool.py', 'report', '--dir', './outputs', '--algo', 'sha256']' returned non-zero exit status 2.
+2026-03-08 21:03:17,848 - INFO - Memulai: Web Scraper
+2026-03-08 21:03:21,376 - INFO - Selesai: Web Scraper
+2026-03-08 21:03:21,376 - ERROR - Gagal membuat summary: Expecting value: line 1 column 1 (char 0)
+2026-03-08 21:04:00,737 - INFO - Memulai: Socket Scan
+2026-03-08 21:04:00,876 - ERROR - Gagal menjalankan Socket Scan: Command '['python', 'src/scanner.py', '--host', '127.0.0.1', '--ports', '1-200,135,445,653,3306']' returned non-zero exit status 1.
+2026-03-08 21:04:00,876 - INFO - Memulai: Crypto Report
+2026-03-08 21:04:00,961 - ERROR - Gagal menjalankan Crypto Report: Command '['python', 'src/crypto_tool.py', 'report', '--dir', './outputs', '--algo', 'sha256']' returned non-zero exit status 2.
+2026-03-08 21:04:00,961 - INFO - Memulai: Web Scraper
+2026-03-08 21:04:04,261 - INFO - Selesai: Web Scraper
+2026-03-08 21:04:04,261 - ERROR - Gagal membuat summary: Expecting value: line 1 column 1 (char 0)
+2026-03-08 21:26:08,320 - INFO - Memulai: Socket Scan
+2026-03-08 21:26:08,573 - ERROR - Gagal menjalankan Socket Scan: Command '['python', 'src/scanner.py', '--host', '127.0.0.1', '--ports', '1-200,135,445,653,3306']' returned non-zero exit status 1.
+2026-03-08 21:26:08,573 - INFO - Memulai: Crypto Report
+2026-03-08 21:26:08,725 - ERROR - Gagal menjalankan Crypto Report: Command '['python', 'src/crypto_tool.py', 'report', '--dir', './outputs', '--algo', 'sha256']' returned non-zero exit status 2.
+2026-03-08 21:26:08,725 - INFO - Memulai: Web Scraper
+2026-03-08 21:26:14,231 - INFO - Selesai: Web Scraper
+2026-03-08 21:26:14,239 - ERROR - Gagal membuat summary: Expecting value: line 1 column 1 (char 0)
+2026-03-08 21:26:20,896 - INFO - Memulai: Socket Scan
+2026-03-08 21:26:21,101 - ERROR - Gagal menjalankan Socket Scan: Command '['python', 'src/scanner.py', '--host', '127.0.0.1', '--ports', '1-200,135,445,653,3306']' returned non-zero exit status 1.
+2026-03-08 21:26:21,102 - INFO - Memulai: Crypto Report
+2026-03-08 21:26:21,207 - ERROR - Gagal menjalankan Crypto Report: Command '['python', 'src/crypto_tool.py', 'report', '--dir', './outputs', '--algo', 'sha256']' returned non-zero exit status 2.
+2026-03-08 21:26:21,207 - INFO - Memulai: Web Scraper
+2026-03-08 21:26:26,048 - INFO - Selesai: Web Scraper
+2026-03-08 21:26:26,050 - ERROR - Gagal membuat summary: Expecting value: line 1 column 1 (char 0)
+2026-03-08 22:43:15,141 - INFO - Memulai: Socket Scan
+2026-03-08 22:43:15,328 - ERROR - Gagal menjalankan Socket Scan: Command '['python', 'src/scanner.py', '--host', '127.0.0.1', '--ports', '1-200,135,445,653,3306']' returned non-zero exit status 1.
+2026-03-08 22:43:15,328 - INFO - Memulai: Crypto Report
+2026-03-08 22:43:15,613 - INFO - Selesai: Crypto Report
+2026-03-08 22:43:15,618 - INFO - Memulai: Web Scraper
+2026-03-08 22:43:18,195 - INFO - Selesai: Web Scraper
+2026-03-08 22:43:18,195 - ERROR - Gagal membuat summary: Expecting value: line 1 column 1 (char 0)
+2026-03-08 22:46:07,070 - INFO - Memulai: Socket Scan
+2026-03-08 22:53:02,712 - INFO - Selesai: Socket Scan
+2026-03-08 22:53:04,514 - INFO - Memulai: Crypto Report
+2026-03-08 22:53:08,601 - INFO - Selesai: Crypto Report
+2026-03-08 22:53:08,601 - INFO - Memulai: Web Scraper
+2026-03-08 22:53:14,126 - INFO - Selesai: Web Scraper
+2026-03-08 22:53:14,172 - INFO - Summary berhasil dibuat di outputs/summary.json

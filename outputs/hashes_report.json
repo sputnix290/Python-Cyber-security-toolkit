@@ -1,0 +1,30 @@
+[
+    {
+        "filename": "hashes_report.json",
+        "size": 982,
+        "algorithm": "sha256",
+        "hash": "a9141b8bdb216cd4747a4356251f6195b19e025a112635cd992f0c3ff406042b",
+        "timestamp": "2026-03-08T15:53:08.496050"
+    },
+    {
+        "filename": "run.log",
+        "size": 3663,
+        "algorithm": "sha256",
+        "hash": "e830e391bcaa0c90b62e2eb53a2d752e661bf169644c4ff7f96be607cb6bb802",
+        "timestamp": "2026-03-08T15:53:08.563970"
+    },
+    {
+        "filename": "scan_results.json",
+        "size": 34615,
+        "algorithm": "sha256",
+        "hash": "bd80d177507392caf0df1f09ce21af331a7aed37ecfe5e8a350973079f09403f",
+        "timestamp": "2026-03-08T15:53:08.563970"
+    },
+    {
+        "filename": "scraped_alerts.json",
+        "size": 2,
+        "algorithm": "sha256",
+        "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "timestamp": "2026-03-08T15:53:08.566864"
+    }
+]

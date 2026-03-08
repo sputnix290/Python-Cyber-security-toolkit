@@ -1,0 +1,13 @@
+{
+    "scan_summary": {
+        "open_ports_count": 2,
+        "top_banners": []
+    },
+    "hash_report_summary": {
+        "files_hashed": 4
+    },
+    "scraper_summary": {
+        "advisories_collected": 10,
+        "latest_title": "CVE-1999-0095"
+    }
+}

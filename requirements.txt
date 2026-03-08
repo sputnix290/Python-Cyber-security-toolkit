@@ -1,0 +1,17 @@
+# Networking / HTTP
+requests
+httpx
+
+# Web Scraping
+beautifulsoup4
+lxml
+selectolax
+
+# Cryptography (optional AES bonus feature)
+cryptography
+
+# Utilities
+python-dateutil
+
+#install full
+pip install -r requirements.txt
